@@ -8,9 +8,9 @@ body:
   hash: sha256:6b5cd5c363ffedb6ad752cf0039215aa4bea5f1a81d889502d977d3a4329f8f0
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法華指掌疏卷一之上, id: KR6d0097_X_1a-juan-start, juan_n: 1a, jhead: 法華指掌疏卷一之上}
-  - {type: 其他, offset: 15, content: 經題, id: KR6d0097_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 1893, content: 譯者, id: KR6d0097_X_1a-mulu-2, level: '1'}
-  - {type: 其他, offset: 2216, content: 序品第一, id: KR6d0097_X_1a-mulu-3, level: '1'}
+  - {type: 'cbeta:mulu', offset: 15, content: 經題, id: KR6d0097_X_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1893, content: 譯者, id: KR6d0097_X_1a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2216, content: 序品第一, id: KR6d0097_X_1a-mulu-3, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 37781, content: 法華指掌疏卷一之上, id: KR6d0097_X_1a-juan-end, juan_n: 1a, jhead: 法華指掌疏卷一之上}
 metadata:
   title: 法華經指掌疏
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X33/X33n0631.xml
     old_id: X33n0631
-hash: sha256:48696d5afbdc6e17d550f3ffda02a4d8763c5522f2f16925712f11d88bc9e327
+hash: sha256:1cd7f581a50001e3cdced5cdf84afee01861043f99efbb70db57874f567659ca
