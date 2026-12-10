@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6d0097/v1
 canonical_location: https://kanripo.org/bkk/KR6d0097/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 法華經指掌疏
   identifiers:
@@ -18,185 +18,424 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
 assets:
   parts:
   - {seq: 0, filename: KR6d0097_000.yaml, hash: 'sha256:9b79ae265e5eecbb7ab43f05117ddc39f7986c4a558590965969ed6477a50467'}
-  - {seq: 2, filename: KR6d0097_002.yaml, hash: 'sha256:1cd7f581a50001e3cdced5cdf84afee01861043f99efbb70db57874f567659ca'}
-  - {seq: 3, filename: KR6d0097_003.yaml, hash: 'sha256:b9243000377270a08b6391265ddc6980c8c099d8c80be241e86c82768e9e96ef'}
-  - {seq: 4, filename: KR6d0097_004.yaml, hash: 'sha256:5ccd5f2d2082c3f01f369066f808a3cfe2279d9b97fdd316e598f88ff86f1d11'}
-  - {seq: 5, filename: KR6d0097_005.yaml, hash: 'sha256:50569b8b34aeac9f9046ae6676b32cbd385d61cd98dfc711a6118f5561fe0a73'}
-  - {seq: 6, filename: KR6d0097_006.yaml, hash: 'sha256:6b4c89b21a1e5fc77cfb6a1aed7327f4f8c61dda9a213106ae405e17cb5bf05e'}
-  - {seq: 7, filename: KR6d0097_007.yaml, hash: 'sha256:ebe39dd1fdbdb41e6e38f32c0e4f6ebac82c4051a9da4ba5576f79c114cd95b6'}
-  - {seq: 8, filename: KR6d0097_008.yaml, hash: 'sha256:38a71987877ec4aff0ffad1d11259249c6d065728b3390b56d683f68549599e3'}
-  - {seq: 9, filename: KR6d0097_009.yaml, hash: 'sha256:74aaf7303190864e1476b10d6a69928fba99600e262f2943fb09fc62e8bcac3b'}
-  - {seq: 10, filename: KR6d0097_010.yaml, hash: 'sha256:67c50fe8e6d538eec5f55bab243a0ed35647f909c29d0041d50a69d201f8780e'}
+  - {seq: 2, filename: KR6d0097_002.yaml, hash: 'sha256:97a1814eb5f10772dfbfc74fe45560acf9ff90a2d1e0de717331c538fb6e438b'}
+  - {seq: 3, filename: KR6d0097_003.yaml, hash: 'sha256:9df5f3ca49e2f940a12400dd7dcc0e70fbf0c32ac1d8cec216fc1b09d4bb8e47'}
+  - {seq: 4, filename: KR6d0097_004.yaml, hash: 'sha256:3ce5ae9d71092e3d2af38197419b14907bd81f091d34690af5d1870b79b9dd43'}
+  - {seq: 5, filename: KR6d0097_005.yaml, hash: 'sha256:b4eec41bcff9a7424ce8508ede2e06f9410ab5ffdeb05b10092e03393f8fc418'}
+  - {seq: 6, filename: KR6d0097_006.yaml, hash: 'sha256:744fd78c33c70e810f5b039116744839e2f3da08eaf3f7e971762c7f57fd2ba7'}
+  - {seq: 7, filename: KR6d0097_007.yaml, hash: 'sha256:db7e83b32038a40c79bd32ffeac929c9e568323200ecad34a96a7b5ed8f487e7'}
+  - {seq: 8, filename: KR6d0097_008.yaml, hash: 'sha256:37957421e472f025ceafd3b99ff7c95d0ed19ec996e8dc8173a252bf9efb2338'}
+  - {seq: 9, filename: KR6d0097_009.yaml, hash: 'sha256:cea2c8c8aead68afce7b5b1eb9499bd28de4a408fab019f9cd901ba4adce8dc8'}
+  - {seq: 10, filename: KR6d0097_010.yaml, hash: 'sha256:c935755dea060fbcb0c2a763ebe7f92dfdca58aa745fe2bc7723a3883caa5539'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6d0097_000.markers.yaml, hash: 'sha256:bfaf2aeafaf533b3ce5e1c58fe52ca11003e1dcfad99ed71a4991bf104986963'}
-  - {seq: 2, role: markers, filename: assets/KR6d0097_002.markers.yaml, hash: 'sha256:adef43c22c6b9289a64bca4c21b2c45d0eef9d820fb57a1ffb7d5f1cb7279d08'}
-  - {seq: 3, role: markers, filename: assets/KR6d0097_003.markers.yaml, hash: 'sha256:3337f861ed03b024afa1a8723d30b296f40eebf5d03460720831cfc8db32596a'}
-  - {seq: 4, role: markers, filename: assets/KR6d0097_004.markers.yaml, hash: 'sha256:22dcdd2c8013947aba0db28e29d4d925c6db977a2a5e9cc13cca5cf739def6cb'}
-  - {seq: 5, role: markers, filename: assets/KR6d0097_005.markers.yaml, hash: 'sha256:f05c44614bc14b5e5df755de96a2c3f1af45fc107922f1303d75874429995e7a'}
-  - {seq: 6, role: markers, filename: assets/KR6d0097_006.markers.yaml, hash: 'sha256:191a4bf1606a47c0681fab4fc6ff136605b9d081768379c6bdda3ebccc1fad10'}
-  - {seq: 7, role: markers, filename: assets/KR6d0097_007.markers.yaml, hash: 'sha256:8df5e8ea6b5d447ac804821fa440ab42a4dbddb4afeb68150b7630e60025da93'}
-  - {seq: 8, role: markers, filename: assets/KR6d0097_008.markers.yaml, hash: 'sha256:1ca8eff38dce3bd9cc474f3f991d499e635ba2821a7b6e566950202924b74b6c'}
-  - {seq: 9, role: markers, filename: assets/KR6d0097_009.markers.yaml, hash: 'sha256:7ae2c3a1c5252fddd79e96d8073f2ab9c39576062fca7b58d825c9477b9160f1'}
-  - {seq: 10, role: markers, filename: assets/KR6d0097_010.markers.yaml, hash: 'sha256:032e08273411d05777c09a407ec02541007bf5e00b55199c0e0c38b1632ad2a2'}
+  - {seq: 2, role: markers, filename: assets/KR6d0097_002.markers.yaml, hash: 'sha256:513ebf12c3ea74e5f015cf9e26f0cee636a86deb65efd47acdaa46233dc68a40'}
+  - {seq: 3, role: markers, filename: assets/KR6d0097_003.markers.yaml, hash: 'sha256:ebc872cace6788918c8f917eeb688d02c64e5d0c482fdc435f261135f6489dac'}
+  - {seq: 4, role: markers, filename: assets/KR6d0097_004.markers.yaml, hash: 'sha256:9374843dc8ee9bb1adcf824ffcc781b0ee923c5236b19ca5e72b745959cd8489'}
+  - {seq: 5, role: markers, filename: assets/KR6d0097_005.markers.yaml, hash: 'sha256:9bc2721a367e6a9eeb8ba40a26daee3584c66c35163b797c4c30f6534bf9e2e5'}
+  - {seq: 6, role: markers, filename: assets/KR6d0097_006.markers.yaml, hash: 'sha256:8eba04569b5d5d5ed2da956708b1ee3507d4be12f2ff9efa51a42506e63dca11'}
+  - {seq: 7, role: markers, filename: assets/KR6d0097_007.markers.yaml, hash: 'sha256:7a5ac12a172ee1aa76eec354d5bf960177a44a2e31bbb9ab488d3b55320655af'}
+  - {seq: 8, role: markers, filename: assets/KR6d0097_008.markers.yaml, hash: 'sha256:d70090f836682b9e236aa1ca427a379319bdef87aee6d05af68cf5f241e7d42e'}
+  - {seq: 9, role: markers, filename: assets/KR6d0097_009.markers.yaml, hash: 'sha256:ecdfc13df24b17e77cb88f9a0aa427ce7b3e04eab21a812c9c79db2b43bf8026'}
+  - {seq: 10, role: markers, filename: assets/KR6d0097_010.markers.yaml, hash: 'sha256:eafa78bf6286eff55f7d90624ea5ce4bfbcc01e402596e36a2f35def73c6b538'}
 table_of_contents:
-- ref: {seq: 2, marker_id: KR6d0097_X_1a-juan-start, span: [body, 0, 38115]}
+- ref:
+    seq: 2
+    marker_id: KR6d0097_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 38115
   label: 法華指掌疏卷一之上
   type: juan
   level: 1
-- ref: {seq: 2, marker_id: KR6d0097_X_1a-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 2
+    marker_id: KR6d0097_X_1a-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 經題
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6d0097_X_1a-mulu-2, span: [body, 1893, 1893]}
+- ref:
+    seq: 2
+    marker_id: KR6d0097_X_1a-mulu-2
+    span:
+    - body
+    - 1893
+    - 1893
   label: 譯者
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6d0097_X_1a-mulu-3, span: [body, 2216, 2216]}
+- ref:
+    seq: 2
+    marker_id: KR6d0097_X_1a-mulu-3
+    span:
+    - body
+    - 2216
+    - 2216
   label: 序品第一
   type: mulu
   level: 1
-- ref: {seq: 3, marker_id: KR6d0097_X_1b-juan-start, span: [body, 0, 27952]}
+- ref:
+    seq: 3
+    marker_id: KR6d0097_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 27952
   label: 法華指掌疏卷一之下
   type: juan
   level: 1
-- ref: {seq: 3, marker_id: KR6d0097_X_1b-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 3
+    marker_id: KR6d0097_X_1b-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 方便品第二
   type: mulu
   level: 1
-- ref: {seq: 4, marker_id: KR6d0097_X_2a-juan-start, span: [body, 0, 31960]}
+- ref:
+    seq: 4
+    marker_id: KR6d0097_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 31960
   label: 法華指掌疏卷二之上
   type: juan
   level: 1
-- ref: {seq: 4, marker_id: KR6d0097_X_2a-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 4
+    marker_id: KR6d0097_X_2a-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 譬喻品第三
   type: mulu
   level: 1
-- ref: {seq: 5, marker_id: KR6d0097_X_2b-juan-start, span: [body, 0, 24359]}
+- ref:
+    seq: 5
+    marker_id: KR6d0097_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 24359
   label: 妙法蓮華經指掌疏卷二之下
   type: juan
   level: 1
-- ref: {seq: 5, marker_id: KR6d0097_X_2b-mulu-1, span: [body, 6006, 6006]}
+- ref:
+    seq: 5
+    marker_id: KR6d0097_X_2b-mulu-1
+    span:
+    - body
+    - 6006
+    - 6006
   label: 信解品第四
   type: mulu
   level: 1
-- ref: {seq: 6, marker_id: KR6d0097_X_003-juan-start, span: [body, 0, 30963]}
+- ref:
+    seq: 6
+    marker_id: KR6d0097_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 30963
   label: 法華指掌疏卷第三
   type: juan
   level: 1
-- ref: {seq: 6, marker_id: KR6d0097_X_003-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 6
+    marker_id: KR6d0097_X_003-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 藥草喻品第五
   type: mulu
   level: 1
-- ref: {seq: 6, marker_id: KR6d0097_X_003-mulu-2, span: [body, 10219, 10219]}
+- ref:
+    seq: 6
+    marker_id: KR6d0097_X_003-mulu-2
+    span:
+    - body
+    - 10219
+    - 10219
   label: 授記品第六
   type: mulu
   level: 1
-- ref: {seq: 6, marker_id: KR6d0097_X_003-mulu-3, span: [body, 14566, 14566]}
+- ref:
+    seq: 6
+    marker_id: KR6d0097_X_003-mulu-3
+    span:
+    - body
+    - 14566
+    - 14566
   label: 化城喻品第七
   type: mulu
   level: 1
-- ref: {seq: 7, marker_id: KR6d0097_X_004-juan-start, span: [body, 0, 36263]}
+- ref:
+    seq: 7
+    marker_id: KR6d0097_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 36263
   label: 法華指掌疏卷第四
   type: juan
   level: 1
-- ref: {seq: 7, marker_id: KR6d0097_X_004-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 7
+    marker_id: KR6d0097_X_004-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 五百弟子受記品第八
   type: mulu
   level: 1
-- ref: {seq: 7, marker_id: KR6d0097_X_004-mulu-2, span: [body, 8065, 8065]}
+- ref:
+    seq: 7
+    marker_id: KR6d0097_X_004-mulu-2
+    span:
+    - body
+    - 8065
+    - 8065
   label: 授學無學人記品第九
   type: mulu
   level: 1
-- ref: {seq: 7, marker_id: KR6d0097_X_004-mulu-3, span: [body, 11366, 11366]}
+- ref:
+    seq: 7
+    marker_id: KR6d0097_X_004-mulu-3
+    span:
+    - body
+    - 11366
+    - 11366
   label: 法師品第十
   type: mulu
   level: 1
-- ref: {seq: 7, marker_id: KR6d0097_X_004-mulu-4, span: [body, 18554, 18554]}
+- ref:
+    seq: 7
+    marker_id: KR6d0097_X_004-mulu-4
+    span:
+    - body
+    - 18554
+    - 18554
   label: 見寶塔品第十一
   type: mulu
   level: 1
-- ref: {seq: 7, marker_id: KR6d0097_X_004-mulu-5, span: [body, 26325, 26325]}
+- ref:
+    seq: 7
+    marker_id: KR6d0097_X_004-mulu-5
+    span:
+    - body
+    - 26325
+    - 26325
   label: 提婆達多品第十二
   type: mulu
   level: 1
-- ref: {seq: 7, marker_id: KR6d0097_X_004-mulu-6, span: [body, 32544, 32544]}
+- ref:
+    seq: 7
+    marker_id: KR6d0097_X_004-mulu-6
+    span:
+    - body
+    - 32544
+    - 32544
   label: 持品第十三
   type: mulu
   level: 1
-- ref: {seq: 8, marker_id: KR6d0097_X_005-juan-start, span: [body, 0, 31449]}
+- ref:
+    seq: 8
+    marker_id: KR6d0097_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 31449
   label: 法華指掌疏卷第五
   type: juan
   level: 1
-- ref: {seq: 8, marker_id: KR6d0097_X_005-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 8
+    marker_id: KR6d0097_X_005-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 安樂行品第十四
   type: mulu
   level: 1
-- ref: {seq: 8, marker_id: KR6d0097_X_005-mulu-2, span: [body, 11821, 11821]}
+- ref:
+    seq: 8
+    marker_id: KR6d0097_X_005-mulu-2
+    span:
+    - body
+    - 11821
+    - 11821
   label: 從地涌出品第十五
   type: mulu
   level: 1
-- ref: {seq: 8, marker_id: KR6d0097_X_005-mulu-3, span: [body, 19181, 19181]}
+- ref:
+    seq: 8
+    marker_id: KR6d0097_X_005-mulu-3
+    span:
+    - body
+    - 19181
+    - 19181
   label: 如來壽量品第十六
   type: mulu
   level: 1
-- ref: {seq: 8, marker_id: KR6d0097_X_005-mulu-4, span: [body, 25438, 25438]}
+- ref:
+    seq: 8
+    marker_id: KR6d0097_X_005-mulu-4
+    span:
+    - body
+    - 25438
+    - 25438
   label: 分別功德品第十七
   type: mulu
   level: 1
-- ref: {seq: 9, marker_id: KR6d0097_X_006-juan-start, span: [body, 0, 26245]}
+- ref:
+    seq: 9
+    marker_id: KR6d0097_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 26245
   label: 法華指掌疏卷第六
   type: juan
   level: 1
-- ref: {seq: 9, marker_id: KR6d0097_X_006-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 9
+    marker_id: KR6d0097_X_006-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 隨喜功德品第十八
   type: mulu
   level: 1
-- ref: {seq: 9, marker_id: KR6d0097_X_006-mulu-2, span: [body, 3251, 3251]}
+- ref:
+    seq: 9
+    marker_id: KR6d0097_X_006-mulu-2
+    span:
+    - body
+    - 3251
+    - 3251
   label: 法師功德品第十九
   type: mulu
   level: 1
-- ref: {seq: 9, marker_id: KR6d0097_X_006-mulu-3, span: [body, 9003, 9003]}
+- ref:
+    seq: 9
+    marker_id: KR6d0097_X_006-mulu-3
+    span:
+    - body
+    - 9003
+    - 9003
   label: 常不輕菩薩品第二十
   type: mulu
   level: 1
-- ref: {seq: 9, marker_id: KR6d0097_X_006-mulu-4, span: [body, 12365, 12365]}
+- ref:
+    seq: 9
+    marker_id: KR6d0097_X_006-mulu-4
+    span:
+    - body
+    - 12365
+    - 12365
   label: 如來神力品第二十一
   type: mulu
   level: 1
-- ref: {seq: 9, marker_id: KR6d0097_X_006-mulu-5, span: [body, 15417, 15417]}
+- ref:
+    seq: 9
+    marker_id: KR6d0097_X_006-mulu-5
+    span:
+    - body
+    - 15417
+    - 15417
   label: 囑累品第二十二
   type: mulu
   level: 1
-- ref: {seq: 9, marker_id: KR6d0097_X_006-mulu-6, span: [body, 17064, 17064]}
+- ref:
+    seq: 9
+    marker_id: KR6d0097_X_006-mulu-6
+    span:
+    - body
+    - 17064
+    - 17064
   label: 藥王菩薩本事品第二十三
   type: mulu
   level: 1
-- ref: {seq: 10, marker_id: KR6d0097_X_007-juan-start, span: [body, 0, 29871]}
+- ref:
+    seq: 10
+    marker_id: KR6d0097_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 29871
   label: 法華指掌疏卷第七
   type: juan
   level: 1
-- ref: {seq: 10, marker_id: KR6d0097_X_007-mulu-1, span: [body, 15, 15]}
+- ref:
+    seq: 10
+    marker_id: KR6d0097_X_007-mulu-1
+    span:
+    - body
+    - 15
+    - 15
   label: 妙音菩薩品第二十四
   type: mulu
   level: 1
-- ref: {seq: 10, marker_id: KR6d0097_X_007-mulu-2, span: [body, 6095, 6095]}
+- ref:
+    seq: 10
+    marker_id: KR6d0097_X_007-mulu-2
+    span:
+    - body
+    - 6095
+    - 6095
   label: 觀世音菩薩普門品第二十五
   type: mulu
   level: 1
-- ref: {seq: 10, marker_id: KR6d0097_X_007-mulu-3, span: [body, 18208, 18208]}
+- ref:
+    seq: 10
+    marker_id: KR6d0097_X_007-mulu-3
+    span:
+    - body
+    - 18208
+    - 18208
   label: 陀羅尼品第二十六
   type: mulu
   level: 1
-- ref: {seq: 10, marker_id: KR6d0097_X_007-mulu-4, span: [body, 20853, 20853]}
+- ref:
+    seq: 10
+    marker_id: KR6d0097_X_007-mulu-4
+    span:
+    - body
+    - 20853
+    - 20853
   label: 妙莊嚴王本事品第二十七
   type: mulu
   level: 1
-- ref: {seq: 10, marker_id: KR6d0097_X_007-mulu-5, span: [body, 25407, 25407]}
+- ref:
+    seq: 10
+    marker_id: KR6d0097_X_007-mulu-5
+    span:
+    - body
+    - 25407
+    - 25407
   label: 普賢菩薩勸發品第二十八
   type: mulu
   level: 1
-hash: sha256:053cf0e5bb3fde0f5ea13cf94b18cfa4318e9f1d6f69680ecf25c6e69902a078
+hash: sha256:49f40997603db34bc6e7fa29d9b8c5ffaa3bade5aad44e937f646808ba91c7b9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:7d600940f94de503e3132521405fc8529094b42713edc85acf5913f3e12be769
